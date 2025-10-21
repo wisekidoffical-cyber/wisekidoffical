@@ -1,0 +1,2 @@
+# wisekidoffical
+i love tec
